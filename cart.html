@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Order</title>
+    <link rel="stylesheet" href="buy.css">
+</head>
+
+<body>
+
+<div class="buy-container">
+
+    <h1>Food Details</h1>
+
+    <img id="foodImage" alt="Food Image">
+    <h2 id="foodName"></h2>
+    <h3 id="foodPrice"></h3>
+
+    <hr>
+        <h2>Payment Details</h2>
+
+    <form onsubmit="event.preventDefault(); alert('Order placed successfully! This is a demo.');">
+
+        <label>Customer Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" placeholder="Enter mobile number"
+               pattern="[0-9]{10}" required>
+
+        <label>Delivery Address:</label>
+        <textarea placeholder="Enter your address" required></textarea>
+        <h2>Payment Method:</h2>
+
+<select id="payment" onchange="showPayment()">
+    <option value="">Select Payment Method</option>
+    <option value="cod">Cash on Delivery</option>
+    <option value="upi">UPI (Demo)</option>
+    <option value="card">Card (Demo)</option>
+</select>
+
+<div id="cod" class="payment-box" style="display:none;">
+    <h3>Cash on Delivery</h3>
+    <p>Pay the amount when your food is delivered.</p>
+    <button onclick="placeOrder()">Confirm Order</button>
+</div>
+
+
+<div id="upi" class="payment-box" style="display:none;">
+
+    <h3>UPI Payment</h3>
+
+    <h4>Scan QR Code to Pay</h4>
+
+    <img src="https://img.magnific.com/free-vector/scan-qr-code-box_78370-5861.jpg?semt=ais_hybrid&w=740&q=80" alt="Payment QR Code"
+         width="200" height="200">
+
+    <p>Scan using Google Pay, PhonePe or Paytm</p>
+
+    <input type="text" placeholder="Enter UPI Transaction ID">
+
+    <button type="button" onclick="demoPayment()">
+        Verify Payment
+    </button>
+
+</div>
+
+
+<div id="card" class="payment-box" style="display:none;">
+    <h3>Card Payment</h3>
+
+    <input type="text" placeholder="Card Holder Name">
+    <input type="text" placeholder="Card Number">
+    <input type="text" placeholder="Expiry Date">
+    <input type="password" placeholder="CVV">
+
+    <button onclick="demoPayment()">Pay Now</button>
+</div>
+
+<script>
+function showPayment() {
+
+    document.getElementById("cod").style.display = "none";
+    document.getElementById("upi").style.display = "none";
+    document.getElementById("card").style.display = "none";
+
+    var method = document.getElementById("payment").value;
+
+    if (method == "cod") {
+        document.getElementById("cod").style.display = "block";
+    }
+
+    else if (method == "upi") {
+        document.getElementById("upi").style.display = "block";
+    }
+
+    else if (method == "card") {
+        document.getElementById("card").style.display = "block";
+    }
+}
+
+function placeOrder() {
+    alert("Your order has been placed successfully!");
+}
+
+function demoPayment() {
+    alert("This is a demo payment. No real transaction is made.");
+}
+</script>
+
+    </form>
+
+    <a href="index.html" class="home-btn">Back to Home</a>
+
+</div>
+
+<script>
+
+
+var name = localStorage.getItem("foodName");
+var price = localStorage.getItem("foodPrice");
+var image = localStorage.getItem("foodImage");
+
+document.getElementById("foodName").innerText = name;
+document.getElementById("foodPrice").innerText = "Price: ₹" + price;
+document.getElementById("foodImage").src = image;
+
+
+
+</script>
+
+</body>
+</html>

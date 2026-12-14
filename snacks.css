@@ -1,0 +1,125 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff9ed;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: chocolate;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+.food-box {
+    background-color: white;
+    border: 2px solid chocolate;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.food-box img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.food-box h3 {
+    color: chocolate;
+    font-size: 20px;
+}
+
+.food-box p {
+    font-size: 18px;
+    color: #333;
+}
+
+.food-box button {
+    background-color: chocolate;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.food-box button:hover {
+    background-color: #a0522d;
+}
+
+.home-btn {
+    display: inline-block;
+    background-color: chocolate;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 25px;
+}
+
+@media (max-width: 700px) {
+    .food-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+.food-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 30px auto;
+}
+
+.food-box {
+    width: 230px;
+    min-height: 400px;
+    padding: 15px;
+    box-sizing: border-box;
+    border: 2px solid #888;
+    border-radius: 12px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 2px 8px gray;
+}
+
+.food-box summary {
+    min-height: 65px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.food-box img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
+    border-radius: 8px;
+}
+
+.food-box h3 {
+    font-size: 18px;
+}
+
+.food-box button {
+    background-color: darkgreen;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

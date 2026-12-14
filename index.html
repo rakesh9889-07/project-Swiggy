@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>swiggy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-bar">
+    <h3>🛒 Fresh food</h3>
+    <div class="account">
+        <a href="login.html">👤 Login</a>
+    </div>
+</div>
+    <h1>Swiggy Welcomes You!</h1>
+    <h2>Special Offers !</h2>
+    <h3>20% OFF on Fresh food</h3>
+    <nav>
+        categories
+        products
+        profile
+    </nav>
+    <p>Get Fresh fruits at the Best Price</p>
+    <div class="search-box">
+    <input type="text" id="foodSearch"
+    placeholder="Search foods and Snacks">
+
+    <button onclick="searchFood()">Search</button>
+</div>
+    <h2>categories</h2>
+
+<div class="categories">
+    <div class="category">
+        <a href="veg.html">
+        <img src="https://img.magnific.com/free-psd/authentic-indian-thali-platter-with-assorted-vegetarian-dishes_84443-64972.jpg?semt=ais_hybrid&w=740&q=80">
+        <h3>Veg</h3>
+        </a>
+    </div>
+
+    <div class="category">
+        <a href="non veg.html">
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/048/341/350/small/among-the-spiciest-non-vegetarian-foods-is-tandoori-chicken-photo.jpg">
+        <h3>Non Veg</h3>
+        </a>
+    </div>
+
+    <div class="category">
+        <a href="snacks.html">
+        <img src="https://images.pexels.com/photos/39524791/pexels-photo-39524791/free-photo-of-assorted-indian-sweets-and-snacks-on-tray.jpeg?cs=tinysrgb&dpr=1&w=500">
+        <h3>Snacks</h3>
+        </a>
+    </div>
+
+    <div class="category">
+        <a href="beverages.html">
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/026/500/574/small/summer-refreshing-beverages-photo.jpg">
+        <h3>Beverages</h3>
+        </a>
+    </div>
+</div>
+    <h2>popular products</h2>
+    <!-- Popular Products -->
+<div class="products">
+   <section class="popular-section">
+
+    <!-- LEFT -->
+    <div class="food-image">
+        <img src="https://i0.wp.com/tomatoblues.com/wp-content/uploads/2019/02/restaurant-style-vegetable-fried-rice-3-490x740.jpg?resize=490%2C740">
+    </div>
+
+    <!-- CENTER -->
+    <div class="popular-content">
+        <h2>Popular Products</h2>
+
+        <h3>Veg Fried Rice</h3>
+        <p>Price: Rs 300</p>
+        <button onclick="addToBuy('Veg Fried Rice', 300, 'https://i0.wp.com/tomatoblues.com/wp-content/uploads/2019/02/restaurant-style-vegetable-fried-rice-3-490x740.jpg?resize=490%2C740')">Add to Cart</button>
+
+        <h3>Potato Fries</h3>
+        <p>Price: Rs 200</p>
+        <button onclick="addToBuy('Potato Fries', 200, 'https://img.magnific.com/free-vector/3d-realistic-french-fries-red-paper-box-mayochup-condiment-bowl_1441-2192.jpg?semt=ais_hybrid&w=740&q=80')">Add to Cart</button>
+       
+    </div>
+
+    <!-- RIGHT -->
+    <div class="food-image">
+        <img src="https://img.magnific.com/free-vector/3d-realistic-french-fries-red-paper-box-mayochup-condiment-bowl_1441-2192.jpg?semt=ais_hybrid&w=740&q=80">
+    </div>
+
+</section>
+<!-- CUSTOMER RATING FORM --><div class="contact-message"><h2>Rate Our Food ⭐</h2>
+<p>We value your feedback!</p>
+
+<form id="ratingForm">
+
+    <input type="text"
+           id="customerName"
+           placeholder="Enter Your Name"
+           required>
+
+    <h3>How was your experience?</h3>
+
+    <div class="rating">
+
+        <input type="radio" name="star" id="star5" value="5" required>
+        <label for="star5">★</label>
+
+        <input type="radio" name="star" id="star4" value="4">
+        <label for="star4">★</label>
+
+        <input type="radio" name="star" id="star3" value="3">
+        <label for="star3">★</label>
+
+        <input type="radio" name="star" id="star2" value="2">
+        <label for="star2">★</label>
+
+        <input type="radio" name="star" id="star1" value="1">
+        <label for="star1">★</label>
+
+    </div>
+
+    <textarea id="feedback"
+              placeholder="Write your feedback..."
+              required></textarea>
+
+    <button type="submit">Submit Rating</button>
+
+</form>
+
+</div><!-- CUSTOMER RATINGS DISPLAY --><div class="customer-ratings"><h2>⭐ Customer Ratings</h2>
+
+<div class="rating-box">
+
+    <h1 id="averageRating">0.0 / 5</h1>
+
+    <div class="display-stars" id="averageStars">
+        ☆☆☆☆☆
+    </div>
+
+    <p id="totalReviews">No reviews yet</p>
+
+</div>
+
+<h2>Customer Reviews</h2>
+
+<div class="reviews-section">
+    <h2>⭐ Customer Reviews</h2>
+
+    <div class="rating-summary">
+        <h3>Average Rating</h3>
+        <h2 id="averageRating">0.0 / 5</h2>
+        <div id="averageStars">☆☆☆☆☆</div>
+        <p id="totalReviews">No reviews yet</p>
+    </div>
+
+    <div id="reviewList"></div>
+</div>
+
+</div>
+    <div class="review-box">
+
+        <h3>Customer Reviews</h3>
+
+        <p>⭐⭐⭐⭐⭐ Excellent Food!</p>
+
+        <p>⭐⭐⭐⭐ Very Delicious!</p>
+
+        <p>⭐⭐⭐⭐⭐ Good Quality and Taste!</p>
+
+    </div>
+
+</div>
+
+ <!-- CONTACT DETAILS - HORIZONTAL -->
+
+    <h2 class="details-heading">Our Contact Details</h2>
+
+    <div class="contact-details">
+
+        <div class="contact-card">
+            <span>📧</span>
+            <h3>Email Address</h3>
+            <p>fresh@gmail.com</p>
+        </div>
+
+
+        <div class="contact-card">
+            <span>📞</span>
+            <h3>Phone Number</h3>
+            <p>3908765341</p>
+        </div>
+
+
+        <div class="contact-card">
+            <span>📍</span>
+            <h3>Our Location</h3>
+            <p>Virudhai, Tamil Nadu</p>
+        </div>
+
+
+        <div class="contact-card">
+            <span>🕒</span>
+            <h3>Opening Hours</h3>
+            <p>Monday - Sunday</p>
+            <p>9:00 AM - 9:00 PM</p>
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <div class="contact-footer">
+
+        <h3>Fresh Food - Fresh Life ❤️</h3>
+
+        <p>Thank you for choosing us! Enjoy delicious food with us.</p>
+
+        <div class="social-links">
+            <span>Facebook</span>
+            <span>Instagram</span>
+            <span>WhatsApp</span>
+        </div>
+
+        <p class="copyright">
+            © 2026 Fresh Food. All Rights Reserved.
+        </p>
+
+    </div>
+
+</section>
+<script src="script.js"></script>
+<script>
+    <!-- JavaScript Code -->
+    
+    function searchFood() {
+
+    let food = document.getElementById("foodSearch")
+        .value.toLowerCase().trim();
+
+    let foodPages = {
+        "veg fried rice": "veg.html#veg-fried-rice",
+        "paneer butter masala": "veg.html#panner-butter-masala",
+        "panner butter masala": "veg.html#panner-butter-masala",
+        "veg noodles": "veg.html#veg-noodles",
+        "veg meals": "veg.html#veg-meals",
+
+        "sandwich": "snacks.html#sandwich",
+        "burger": "snacks.html#burger",
+        "potato fries": "snacks.html#potato-fries",
+
+        "chicken biryani": "non veg.html#chicken-biryani",
+        "chicken 65": "non veg.html#chicken-65",
+        "egg fried rice": "non veg.html#egg-fried-rice",
+
+        "fresh juice": "beverages.html#fresh-juice",
+        "milkshake": "beverages.html#milkshake",
+        "cold coffee": "beverages.html#cold-coffee"
+    };
+
+    if (foodPages[food]) {
+        window.location.href = foodPages[food];
+    }
+    else {
+        alert("Food not found!");
+    }
+    }
+    </script>
+</body>
+</html>

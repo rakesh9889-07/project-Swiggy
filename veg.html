@@ -1,0 +1,49 @@
+<link rel="stylesheet" href="veg.css">
+<img src="https://media.istockphoto.com/id/2156642133/photo/variety-of-gourmet-dishes-displayed-on-a-table-showcasing-an-array-of-colors-and-textures.jpg?s=612x612&w=0&k=20&c=QPUK8edq-zbami60YvZiBOpI3RP4nwqJ43BtN11j0l0=" alt="">
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Veg Dishes</title>
+    <link rel="stylesheet" href="veg.css">
+</head>
+<body>
+
+    <h1>Veg Dishes</h1>
+
+    <div class="food-container">
+        <details class="food-box"id="veg-fried-rice"open>
+            <summary>Veg Fried Rice</summary>
+            <img src="https://www.shutterstock.com/image-photo/schezwan-paneer-fried-rice-szechuan-260nw-2081149762.jpg" alt="Veg Fried Rice">
+            <h3>Price: ₹300</h3>
+            <h3>20% Offers</h3>
+            <button onclick="addToBuy('Veg Fried Rice', 300,'https://www.shutterstock.com/image-photo/schezwan-paneer-fried-rice-szechuan-260nw-2081149762.jpg')"> Add to Buy</button>
+        </details>
+
+        <details class="food-box"id="paneer-butter-masala"open>
+            <summary>Paneer Butter Masala</summary>
+            <img src="https://t4.ftcdn.net/jpg/11/92/99/17/360_F_1192991791_JKLR6kxLKUh7GiwCE1vZq5R0n9xmq89d.jpg" alt="Paneer Butter Masala">
+            <h3>Price: ₹200</h3>
+            <button onclick="addToBuy('Paneer Butter Masala', 200,'https://t4.ftcdn.net/jpg/11/92/99/17/360_F_1192991791_JKLR6kxLKUh7GiwCE1vZq5R0n9xmq89d.jpg')">Add to Buy</button>
+        </details>
+
+        <details class="food-box"id="veg-noodles"open>
+            <summary>Veg Noodles</summary>
+            <img src="https://media.istockphoto.com/id/1158363200/photo/schezwan-noodles-with-vegetables-in-a-plate.jpg?s=612x612&w=0&k=20&c=T2jJxTgYCvFt_bEeD1A-p6Gbow3676m712PgDRS7o2k=" alt="Veg Noodles">
+            <h3>Price: ₹120</h3>
+            <button onclick="addToBuy('Veg Noodles', 120,'https://media.istockphoto.com/id/1158363200/photo/schezwan-noodles-with-vegetables-in-a-plate.jpg?s=612x612&w=0&k=20&c=T2jJxTgYCvFt_bEeD1A-p6Gbow3676m712PgDRS7o2k=')">Add to Buy</button>
+        </details>
+
+        <details class="food-box"id="veg-meals"open>
+            <summary>Veg Meals</summary>
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/078/525/565/small/traditional-south-indian-meal-rice-sambar-rasam-avial-on-banana-leaf-free-photo.jpg" alt="Veg Meals">
+            <h3>Price: ₹100</h3>
+            <button onclick="addToBuy('Veg Meals', 100,'https://static.vecteezy.com/system/resources/thumbnails/078/525/565/small/traditional-south-indian-meal-rice-sambar-rasam-avial-on-banana-leaf-free-photo.jpg')">Add to Buy</button>
+        </details>
+
+    </div>
+
+    <a href="index.html" class="home-btn">Back to Home</a>
+    <script src="script.js"></script>
+
+</body>
+</html>
